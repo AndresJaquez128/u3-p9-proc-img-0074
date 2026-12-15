@@ -62,4 +62,4 @@
 ![Fusión](resultados-img-0074/14-fusion.jpg)
 
 ## Resultado en terminal
-![alt text](image.png)
+![alt text](file_000000001f788230a0d2beb8c5fdef2e.png) 
